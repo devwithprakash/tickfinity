@@ -1,10 +1,7 @@
 import Redis from "ioredis";
 
 function createRedisConnection() {
-  return new Redis({
-    host: "valkey",
-    port: 6379,
-  });
+  return new Redis(process.env.REDIS_URL);
 }
 
 export const redis = createRedisConnection();
