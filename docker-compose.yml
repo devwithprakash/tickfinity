@@ -1,5 +1,12 @@
 services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    depends_on:
+      - valkey
+
   valkey:
     image: valkey/valkey
     ports:
-      - 6379:6379
+      - "6379:6379"
