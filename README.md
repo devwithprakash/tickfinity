@@ -96,4 +96,4 @@ Redis is used for:
 
 ## Screenshots or Demo Link
 
-No screenshots or demo link are currently available. Add UI images or a hosted demo URL here when ready.
+Demo link: https://youtu.be/J8oN8qtRHRE?si=7TPXwSkZqoiGXz2v
